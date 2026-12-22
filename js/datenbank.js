@@ -96,7 +96,7 @@ const projects = [
    // footerTextKey: "project.3.footer",
    //},
    {
-      number: 4,
+      number: 3,
       titleKey: "project.4.title",
       ongoing: true,
       descriptionKey: "project.4.description",
